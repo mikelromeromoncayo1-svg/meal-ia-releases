@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Meal IA — Analiza tus comidas con IA</title>
+  <meta name="description" content="Haz una foto a tu plato, calcula calorías y macros con IA y sincronízalo automáticamente con Samsung Health." />
+
+  <!-- Open Graph / WhatsApp / Telegram -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Meal IA" />
+  <meta property="og:title" content="Meal IA — Tu diario nutricional con IA" />
+  <meta property="og:description" content="Foto al plato → Calorías y macros con IA → Sincronizado con Samsung Health. Descarga el APK para Android." />
+  <meta property="og:url" content="https://mikelromeromoncayo1-svg.github.io/meal-ia-releases/" />
+  <meta property="og:image" content="https://mikelromeromoncayo1-svg.github.io/meal-ia-releases/og-image.jpg" />
+  <meta property="og:image:secure_url" content="https://mikelromeromoncayo1-svg.github.io/meal-ia-releases/og-image.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Meal IA — Tu diario nutricional con IA" />
+  <meta name="twitter:description" content="Foto al plato → Calorías y macros con IA → Sincronizado con Samsung Health." />
+  <meta name="twitter:image" content="https://mikelromeromoncayo1-svg.github.io/meal-ia-releases/og-image.jpg" />
+
+  <meta name="theme-color" content="#05080D" />
+  <style>
+    :root {
+      --bg: #05080d;
+      --glass: rgba(26, 28, 33, 0.84);
+      --glass-border: rgba(255, 255, 255, 0.14);
+      --text: #f3f4f6;
+      --muted: #9ca3af;
+      --blue: #0077e6;
+      --emerald: #00c896;
+      --lime: #99e500;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background:
+        radial-gradient(ellipse 80% 45% at 50% 0%, rgba(0, 119, 230, 0.28), transparent 68%),
+        radial-gradient(ellipse 60% 35% at 70% 10%, rgba(0, 200, 150, 0.18), transparent 70%),
+        var(--bg);
+      color: var(--text);
+      display: flex;
+      min-height: 100vh;
+      align-items: center;
+      justify-content: center;
+      padding: 24px 16px;
+    }
+
+    .card {
+      max-width: 440px;
+      width: 100%;
+      background: var(--glass);
+      border: 1px solid var(--glass-border);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border-radius: 28px;
+      padding: 32px 24px 26px;
+      text-align: center;
+      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.55);
+    }
+
+    .preview {
+      width: 100%;
+      border-radius: 18px;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      margin-bottom: 20px;
+      display: block;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: rgba(0, 200, 150, 0.14);
+      border: 1px solid rgba(0, 200, 150, 0.35);
+      color: #34d399;
+      font-size: 12px;
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: 30px;
+      letter-spacing: -0.02em;
+    }
+
+    p {
+      margin: 0;
+      color: var(--muted);
+      line-height: 1.55;
+      font-size: 15px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      margin-top: 22px;
+      padding: 15px 24px;
+      border-radius: 16px;
+      background: linear-gradient(135deg, var(--blue), var(--emerald));
+      color: #ffffff;
+      font-weight: 700;
+      text-decoration: none;
+      font-size: 16px;
+      box-shadow: 0 10px 28px rgba(0, 168, 176, 0.32);
+      transition: transform 0.15s ease, filter 0.15s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+      filter: brightness(1.06);
+    }
+
+    .steps {
+      margin: 22px 0 0;
+      text-align: left;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      padding: 16px 18px 16px 32px;
+      border-radius: 18px;
+      font-size: 13.5px;
+      color: #d1d5db;
+      line-height: 1.5;
+    }
+
+    .steps li { margin-bottom: 8px; }
+    .steps li:last-child { margin-bottom: 0; }
+
+    .footer {
+      margin-top: 16px;
+      font-size: 12px;
+      color: #6b7280;
+    }
+
+    .footer a {
+      color: #60a5fa;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <img class="preview" src="og-image.jpg" alt="Meal IA — Diario nutricional con IA" />
+    <div class="badge">● Android · Actualizaciones dentro de la app</div>
+    <h1>Meal IA</h1>
+    <p>Haz una foto a tu plato, deja que la IA calcule calorías y macros y sincronízalo con Samsung Health.</p>
+
+    <a class="btn" href="https://github.com/mikelromeromoncayo1-svg/meal-ia-releases/releases/latest/download/meal-ia.apk">
+      Descargar Meal IA (APK)
+    </a>
+
+    <ol class="steps">
+      <li>Descarga e instala el APK (permite <strong>"Orígenes desconocidos"</strong> si Android lo pide).</li>
+      <li>Abre <strong>Ajustes</strong> en Meal IA y pulsa <em>"Conseguir API Key gratuita"</em> (incluye vídeo guía).</li>
+      <li>Conecta <strong>Health Connect</strong> y actívalo en Samsung Health.</li>
+    </ol>
+
+    <div class="footer">
+      ¿Ya la tienes instalada? Las nuevas versiones te aparecerán en la campana de <strong>Notificaciones</strong> ·
+      <a href="https://github.com/mikelromeromoncayo1-svg/meal-ia-releases/releases">Ver versiones</a>
+    </div>
+  </div>
+</body>
+</html>
